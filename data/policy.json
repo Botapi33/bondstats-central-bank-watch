@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "BondStats Central Bank Watch",
-    "lastUpdated": "2026-12-16T21:06:20Z",
+    "lastUpdated": "2026-12-17T13:09:44Z",
     "methodology": "Official central-bank sources only. Last-known-good values are retained if a refresh fails.",
     "version": "2.0.0",
     "automation": "V3 autonomous official-source discovery: latest/current policy source, decision date and next meeting are rediscovered on each scheduled run. Last-known-good data is retained on source/parser failure.",
-    "lastChecked": "2026-12-17T05:55:06Z",
-    "lastSuccessfulDataUpdate": "2026-12-16T21:06:20Z",
+    "lastChecked": "2026-12-17T13:09:44Z",
+    "lastSuccessfulDataUpdate": "2026-12-17T13:09:44Z",
     "verifiedAgainstOfficialSources": "2026-08-28",
     "verificationNote": "Seed policy rates and next-meeting dates verified against official central-bank sources before release.",
     "refreshResults": {
@@ -19,8 +19,10 @@
         "error": "HTTP Error 404: Not Found"
       },
       "BOE": {
-        "state": "degraded",
-        "error": "BoE next meeting not parsed"
+        "state": "ok",
+        "source": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "decisionDate": "2026-12-17",
+        "nextMeeting": "2027-02-04"
       },
       "BOJ": {
         "state": "ok",
@@ -47,8 +49,8 @@
         "nextMeeting": "2027-02-09"
       }
     },
-    "healthySources": 4,
-    "degradedSources": 3
+    "healthySources": 5,
+    "degradedSources": 2
   },
   "banks": [
     {
@@ -74,7 +76,7 @@
       "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "scheduleUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "official",
-      "lastChecked": "2026-12-17T05:55:06Z",
+      "lastChecked": "2026-12-17T13:09:44Z",
       "refreshState": "degraded",
       "lastSuccessfulDataUpdate": "2026-12-09T11:27:26Z"
     },
@@ -111,7 +113,7 @@
       "scheduleUrl": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
       "status": "official",
       "refreshState": "degraded",
-      "lastChecked": "2026-12-17T05:55:06Z"
+      "lastChecked": "2026-12-17T13:09:44Z"
     },
     {
       "id": "BOE",
@@ -123,22 +125,22 @@
       "rate": 4.0,
       "displayRate": "4.00%",
       "decision": "Hold",
-      "decisionDate": "2026-11-05",
+      "decisionDate": "2026-12-17",
       "previousDisplayRate": "3.75%",
       "changeBp": 0,
       "vote": "6\u20133",
-      "nextMeeting": "2026-12-17",
-      "nextMeetingLabel": "17 December 2026",
+      "nextMeeting": "2027-02-04",
+      "nextMeetingLabel": "4 February 2027",
       "target": "2% CPI inflation",
       "stance": "Restrictive",
       "direction": "Hold",
       "sourceName": "Bank of England",
-      "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "scheduleUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
       "status": "official",
-      "lastChecked": "2026-12-17T05:55:06Z",
-      "refreshState": "degraded",
-      "lastSuccessfulDataUpdate": "2026-11-05T19:58:28Z"
+      "lastChecked": "2026-12-17T13:09:44Z",
+      "refreshState": "ok",
+      "lastSuccessfulDataUpdate": "2026-12-17T13:09:44Z"
     },
     {
       "id": "BOJ",
@@ -162,7 +164,7 @@
       "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/k260319a.htm",
       "scheduleUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
       "status": "official",
-      "lastChecked": "2026-12-17T05:55:06Z",
+      "lastChecked": "2026-12-17T13:09:44Z",
       "refreshState": "ok",
       "lastSuccessfulDataUpdate": "2026-10-30T05:51:58Z"
     },
@@ -188,7 +190,7 @@
       "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
       "scheduleUrl": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
       "status": "official",
-      "lastChecked": "2026-12-17T05:55:06Z",
+      "lastChecked": "2026-12-17T13:09:44Z",
       "refreshState": "ok",
       "lastSuccessfulDataUpdate": "2026-12-10T22:49:32Z"
     },
@@ -224,7 +226,7 @@
       "sourceUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
       "scheduleUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
       "status": "official",
-      "lastChecked": "2026-12-17T05:55:06Z",
+      "lastChecked": "2026-12-17T13:09:44Z",
       "refreshState": "ok",
       "lastSuccessfulDataUpdate": "2026-12-16T21:06:20Z"
     },
@@ -250,7 +252,7 @@
       "sourceUrl": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
       "scheduleUrl": "https://www.rba.gov.au/coming-up/",
       "status": "official",
-      "lastChecked": "2026-12-17T05:55:06Z",
+      "lastChecked": "2026-12-17T13:09:44Z",
       "refreshState": "ok",
       "lastSuccessfulDataUpdate": "2026-12-08T02:03:04Z"
     }
